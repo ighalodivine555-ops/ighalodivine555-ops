@@ -1,1 +1,1 @@
-Hi, I’m Ighalo Divine Osemeahon, an Electrical and Electronic Engineering student and student leader at the University of Port Harcourt, Nigeria. I am interested in programming, robotics, and electrical power engineering
+Hi, I’m Ighalo Divine Osemuahu, an Electrical and Electronic Engineering student and student leader at the University of Port Harcourt, Nigeria. I am interested in programming, robotics, and electrical power engineering
